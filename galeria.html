@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeria</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/galeria.css">
+</head>
+<body>
+  <!-- Sidebar -->
+  <aside class="sidebar">
+  <div class="logo">Meu Painel</div>
+  <nav>
+    <ul>
+      <li><a href="index.html">Painel</a></li>
+      <li><a href="assinatura.html">Assinatura</a></li>
+      <li><a href="eventos.html">Eventos</a></li>
+      <li><a href="equipe.html">Equipe</a></li>
+      <li><a href="localizacoes.html">Localizações</a></li>
+      <li><a href="relatorios.html">Relatórios</a></li>
+      <li><a href="galeria.html" class="active">Galeria</a></li> <!-- coloque "active" na página atual -->
+      <li><a href="pagina.html">Página</a></li>
+      <li><a href="configuracoes/empresa.html">Configurações</a></li> <!-- só um link único para Configurações -->
+    </ul>
+  </nav>
+</aside>
+
+
+  <!-- Conteúdo -->
+  <main class="content">
+    <div class="top-bar">
+      <a href="#" class="btn-view">Ver Página</a>
+    </div>
+
+    <section class="form-box">
+      <h2>Adicionar Imagem</h2>
+      <form>
+        <label>Título</label>
+        <input type="text" placeholder="Digite o título da imagem">
+
+        <label>Descrição</label>
+        <textarea placeholder="Digite uma descrição"></textarea>
+
+        <label>Arquivo de Imagem</label>
+        <input type="file">
+
+        <button type="submit">Adicionar</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painel - ElEvents</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script defer src="js/dashboard.js"></script>
+</head>
+<body>
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="logo">ElEvents</div>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Painel</a></li>
+        <li><a href="assinatura.html">Assinatura</a></li>
+        <li><a href="eventos.html">Eventos</a></li>
+        <li><a href="equipe.html">Equipe</a></li>
+        <li><a href="localizacoes.html">Localizações</a></li>
+        <li><a href="relatorios.html">Relatórios</a></li>
+        <li><a href="galeria.html">Galeria</a></li>
+        <li><a href="pagina.html">Página</a></li>
+        <li><a href="configuracoes/empresa.html">Configurações</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- Conteúdo -->
+  <main class="content">
+    <!-- Botão Ver Página -->
+    <div class="top-bar">
+      <a href="#" class="btn-view">Ver Página</a>
+    </div>
+
+    <section class="stats">
+      <div class="stat-card">
+        <h3>Eventos</h3>
+        <p>12 ativos</p>
+      </div>
+      <div class="stat-card">
+        <h3>Equipe</h3>
+        <p>8 membros</p>
+      </div>
+      <div class="stat-card">
+        <h3>Localizações</h3>
+        <p>5 cadastradas</p>
+      </div>
+    </section>
+
+    <section class="chart-section">
+      <canvas id="visitasChart"></canvas>
+    </section>
+  </main>
+</body>
+</html>

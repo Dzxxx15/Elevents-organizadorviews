@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Relatórios — Elevents</title>
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/relatorios.css" />
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="logo">ElEvents</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Painel</a></li>
+        <li><a href="assinatura.html">Assinatura</a></li>
+        <li><a href="configuracoes/empresa.html">Configurações</a></li>
+        <li><a href="localizacoes.html">Localizações</a></li>
+        <li><a href="equipe.html">Equipe</a></li>
+        <li><a href="eventos.html">Eventos</a></li>
+        <li><a href="relatorios.html" class="active">Relatórios</a></li>
+        <li><a href="galeria.html">Galeria</a></li>
+        <li><a href="pagina.html">Página</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main class="content">
+    <h2>Relatórios — Adicionar / Gerenciar</h2>
+
+    <section class="report-form">
+      <label>Título</label>
+      <input id="reportTitle" type="text" placeholder="Ex: Relatório Mensal - Ago/2025" />
+
+      <label>Data</label>
+      <input id="reportDate" type="date" />
+
+      <label>Descrição</label>
+      <textarea id="reportDesc" rows="3" placeholder="Breve descrição"></textarea>
+
+      <label>Anexo (opcional)</label>
+      <input id="reportFile" type="file" />
+
+      <button id="addReportBtn" class="btn">Adicionar Relatório</button>
+    </section>
+
+    <section>
+      <h3>Relatórios adicionados</h3>
+      <table id="reportsTable" class="table">
+        <thead>
+          <tr>
+            <th>Título</th>
+            <th>Data</th>
+            <th>Descrição</th>
+            <th>Anexo</th>
+            <th>Ações</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="js/relatorios.js" defer></script>
+</body>
+</html>

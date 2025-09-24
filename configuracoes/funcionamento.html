@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Configurações de Funcionamento</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="funcionamento.css">
+</head>
+<body>
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="logo">Meu Painel</div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Dashboard</a></li>
+        <li><a href="empresa.html">Empresa</a></li>
+        <li><a href="funcionamento.html" class="active">Funcionamento</a></li>
+        <li><a href="pagamento.html">Pagamento</a></li>
+        <li><a href="perfil.html">Gerenciar Perfil</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- Conteúdo -->
+  <main class="content">
+    <div class="top-bar">
+      <a href="#" class="btn-view">Ver Página</a>
+    </div>
+
+    <section class="form-box">
+      <h2>Configurações de Funcionamento</h2>
+      <form>
+        <label>Horário de Abertura</label>
+        <input type="time">
+
+        <label>Horário de Fechamento</label>
+        <input type="time">
+
+        <label>Dias de Funcionamento</label>
+        <select multiple>
+          <option>Segunda-feira</option>
+          <option>Terça-feira</option>
+          <option>Quarta-feira</option>
+          <option>Quinta-feira</option>
+          <option>Sexta-feira</option>
+          <option>Sábado</option>
+          <option>Domingo</option>
+        </select>
+
+        <button type="submit">Salvar</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
